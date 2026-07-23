@@ -7,6 +7,6 @@ class SharedLogicAndroidHostTest {
 
     @Test
     fun example() {
-        assertEquals(3, 1 + 4)
+        assertEquals(3, 2 + 4)
     }
 }
